@@ -26,8 +26,8 @@
  */
 defined('MOODLE_INTERNAL') || die();
 $plugin->component = 'certificateelement_coursefieldimg';
-$plugin->version = 2026112800;
-$plugin->release = '1.5.0';
+$plugin->version = 2026112900;
+$plugin->release = '1.6.0';
 $plugin->requires = 2024100700;
 $plugin->supported = [405, 503];
 $plugin->incompatible = 504;
