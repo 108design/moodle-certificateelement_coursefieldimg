@@ -51,7 +51,7 @@ class element extends \tool_certificate\element {
         foreach (image_source::fields() as $id => $field) {
             $choices[$id] = $field->get_formatted_name() . ' (' . $field->get('shortname') . ')';
         }
-        $mform->addElement('select', 'fieldid', get_string('coursefield', 'certificateelement_coursefieldimg'), $choices);
+        $mform->addElement('autocomplete', 'fieldid', get_string('coursefield', 'certificateelement_coursefieldimg'), $choices);
         $mform->addHelpButton('fieldid', 'coursefield', 'certificateelement_coursefieldimg');
         $mform->addElement('static', 'firstimage', '', get_string('firstimage', 'certificateelement_coursefieldimg'));
         $mform->addElement('static', 'snapshotinfo', get_string('snapshots', 'certificateelement_coursefieldimg'),
