@@ -11,6 +11,12 @@
 "/LICENSE.md" -export-ignore -export-subst
 "/README.md" -export-ignore -export-subst
 "/TRADEMARKS.md" -export-ignore -export-subst
+"/amd" -export-ignore -export-subst
+"/amd/build" -export-ignore -export-subst
+"/amd/build/autocomplete_guard.min.js" -export-ignore -export-subst
+"/amd/build/autocomplete_guard.min.js.map" -export-ignore -export-subst
+"/amd/src" -export-ignore -export-subst
+"/amd/src/autocomplete_guard.js" -export-ignore -export-subst
 "/classes" -export-ignore -export-subst
 "/classes/element.php" -export-ignore -export-subst
 "/classes/image_source.php" -export-ignore -export-subst

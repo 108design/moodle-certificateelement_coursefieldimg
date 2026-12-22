@@ -47,6 +47,8 @@ class element extends \tool_certificate\element {
 
     /** Native template controls plus a preview-only course selector. */
     public function render_form_elements($mform) {
+        global $PAGE;
+        $PAGE->requires->js_call_amd('certificateelement_coursefieldimg/autocomplete_guard', 'init');
         $choices = [0 => get_string('choosefield', 'certificateelement_coursefieldimg')];
         foreach (image_source::fields() as $id => $field) {
             $choices[$id] = $field->get_formatted_name() . ' (' . $field->get('shortname') . ')';
